@@ -1,0 +1,18 @@
+[
+  {
+    "inventory_number": "EQ-001",
+    "name": "Компрессор",
+    "equipment_type": "Пневматика",
+    "department": "Цех №1",
+    "manufacture_year": 2020,
+    "condition": "working"
+  },
+  {
+    "inventory_number": "EQ-002",
+    "name": "Токарный станок",
+    "equipment_type": "Станок",
+    "department": "Цех №2",
+    "manufacture_year": 2018,
+    "condition": "needs_repair"
+  }
+]

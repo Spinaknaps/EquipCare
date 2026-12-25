@@ -1,0 +1,5 @@
+Django==5.2.20
+djangorestframework==3.17.2
+pika==1.5.2
+pymongo==4.20.3
+python-dotenv==1.2.4

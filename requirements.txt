@@ -1,0 +1,22 @@
+# Django
+Django
+djangorestframework
+
+# MongoDB
+pymongo==4.20.3
+
+# FastAPI
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+
+# RabbitMQ
+pika==1.5.2
+aio-pika==10.2.7
+python-dotenv==1.2.4
+
+# Testing
+pytest==9.2.0
+pytest-django==4.14.0
+httpx==0.29.0
+
+pydantic==2.14.4

@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+**/*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# Tests
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases
+*.sqlite3
+**/*.sqlite3
+*.db
+**/*.db
+
+# Examples
+examples/
+
+# Logs
+*.log
+
+storage/
