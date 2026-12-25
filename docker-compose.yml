@@ -103,9 +103,7 @@ services:
 
 volumes:
   mongo_data:
-    external: true
     name: equipcare-mongo-data
 
   rabbitmq_data:
-    external: true
     name: equipcare-rabbitmq-data
